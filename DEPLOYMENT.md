@@ -86,7 +86,7 @@ Vercel is the recommended platform as the project is optimized for it.
    - Click **Environment Variables** section
    - Add your variables:
 
-   ```
+   ```text
    Name: PAT_1
    Value: ghp_your_github_personal_access_token
    Environment: Production, Preview, Development
@@ -94,7 +94,7 @@ Vercel is the recommended platform as the project is optimized for it.
 
    Optional variables:
 
-   ```
+   ```text
    CACHE_SECONDS=21600
    WHITELIST=user1,user2
    GIST_WHITELIST=gist_id1,gist_id2

@@ -50,6 +50,7 @@ npm install
 ```
 
 This will install all required dependencies including:
+
 - `axios` - HTTP client for API requests
 - `dotenv` - Environment variable management
 - `jest` - Testing framework
@@ -65,6 +66,7 @@ vercel
 ```
 
 Follow the prompts:
+
 1. Set up and deploy: **Y**
 2. Which scope: Choose your Vercel account
 3. Link to existing project: **N**
@@ -126,26 +128,31 @@ Vercel CLI 28.x.x
 Open your browser or use curl to test:
 
 #### Stats Card
+
 ```
 http://localhost:3000/api?username=anuraghazra
 ```
 
 #### Top Languages
+
 ```
 http://localhost:3000/api/top-langs?username=anuraghazra
 ```
 
 #### Repo Pin
+
 ```
 http://localhost:3000/api/pin?username=anuraghazra&repo=github-readme-stats
 ```
 
 #### Gist Card
+
 ```
 http://localhost:3000/api/gist?id=bbfce31e0217a3689c8d961a356cb10d
 ```
 
 #### WakaTime Stats
+
 ```
 http://localhost:3000/api/wakatime?username=ffflabs
 ```
@@ -180,6 +187,7 @@ github-readme-stats/
 ### Making Changes
 
 1. **Create a feature branch**:
+
    ```bash
    git checkout -b feature/your-feature-name
    ```
@@ -191,11 +199,13 @@ github-readme-stats/
 4. **Run tests** (see Testing section below)
 
 5. **Format code**:
+
    ```bash
    npm run format
    ```
 
 6. **Lint your code**:
+
    ```bash
    npm run lint
    ```
@@ -250,7 +260,7 @@ open coverage/lcov-report/index.html
 
 ### VS Code Debugging
 
-1. **Attach to Process**: 
+1. **Attach to Process**:
    - Start the dev server: `vercel dev`
    - In VS Code, press F5 or use Debug → Start Debugging
    - Select "Node.js: Attach to Process"
@@ -377,6 +387,7 @@ npm run lint -- path/to/file.js
 ### Optimize API Calls
 
 When testing locally, use realistic test cases but avoid:
+
 - Testing with users who have thousands of repositories
 - Making rapid repeated requests
 - Testing without any caching
@@ -384,6 +395,7 @@ When testing locally, use realistic test cases but avoid:
 ## Hot Reloading
 
 Vercel dev supports hot reloading:
+
 - Changes to API files (`api/*.js`) will reload automatically
 - Changes to source files (`src/**`) will reload automatically
 - No need to restart the server for code changes

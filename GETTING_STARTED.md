@@ -5,6 +5,7 @@
 GitHub Readme Stats is a dynamic card generator service that creates beautiful, customizable cards displaying your GitHub statistics. These cards can be embedded directly in your GitHub profile README or any other markdown file.
 
 The application generates various types of cards:
+
 - **Stats Card**: Shows your GitHub statistics including stars, commits, PRs, issues, and contributions
 - **Top Languages Card**: Displays the programming languages you use most
 - **Repo Pin Card**: Creates cards for pinning specific repositories
